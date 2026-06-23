@@ -1,0 +1,168 @@
+[2026-06-23T06:09:24.060+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-06-23T06:09:24.061+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-06-23T06:09:24.063+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-23T06:09:24.064+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-06-23T06:09:24.073+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-23T06:09:24.175+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py    164  0.03s             0           0                                                   0
+================================================================================
+[2026-06-23T06:09:54.414+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  2.13s           2026-06-23T06:09:26                       3
+================================================================================
+[2026-06-23T06:10:24.725+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.55s           2026-06-23T06:09:56                       5
+================================================================================
+[2026-06-23T06:10:55.030+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.57s           2026-06-23T06:10:27                       5
+================================================================================
+[2026-06-23T06:11:25.404+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.52s           2026-06-23T06:10:58                       5
+================================================================================
+[2026-06-23T06:11:55.698+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.58s           2026-06-23T06:11:29                       5
+================================================================================
+[2026-06-23T06:12:25.986+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.51s           2026-06-23T06:12:00                       5
+================================================================================
+[2026-06-23T06:12:56.259+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.52s           2026-06-23T06:12:31                       5
+================================================================================
+[2026-06-23T06:13:26.571+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.61s           2026-06-23T06:13:01                       5
+================================================================================
+[2026-06-23T06:13:45.740+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
+[2026-06-23T06:14:33.123+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-06-23T06:14:33.124+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-06-23T06:14:33.124+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-23T06:14:33.125+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-06-23T06:14:33.141+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-23T06:14:33.225+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py    164  0.03s             0           0                                                   0
+================================================================================
+[2026-06-23T06:15:03.450+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  1.48s           2026-06-23T06:14:34                       3
+================================================================================
+[2026-06-23T06:15:19.324+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
+[2026-06-23T06:16:50.233+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-06-23T06:16:50.234+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-06-23T06:16:50.235+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-23T06:16:50.235+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-06-23T06:16:50.266+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-23T06:16:50.348+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py    178  0.02s             0           0                                                   0
+================================================================================
+[2026-06-23T06:17:20.597+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.60s           2026-06-23T06:16:50                       3
+================================================================================
+[2026-06-23T06:17:50.877+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.73s           2026-06-23T06:17:21                       5
+================================================================================
+[2026-06-23T06:18:20.982+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.53s           2026-06-23T06:17:52                       5
+================================================================================
+[2026-06-23T06:18:51.746+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           0           1  0.53s           2026-06-23T06:18:23                       5
+================================================================================
+[2026-06-23T06:19:11.891+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
+[2026-06-23T06:19:54.471+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-06-23T06:19:54.472+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-06-23T06:19:54.473+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-23T06:19:54.473+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-06-23T06:19:54.490+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-23T06:19:54.560+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py    178  0.02s             0           0                                                   0
+================================================================================
+[2026-06-23T06:20:24.603+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/etl_api_pipeline.py                           1           0  0.84s           2026-06-23T06:19:55                      24
+================================================================================
+[2026-06-23T06:20:41.288+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
