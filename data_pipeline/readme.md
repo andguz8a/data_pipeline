@@ -472,4 +472,4 @@ FROM dim_product;
 | Canonical product name | `.str.title()` normalization | Consistent, deterministic, no manual mapping required |
 | Category assignment | `"Uncategorized"` for all | No catalog API implemented; documented as extension point |
 | Fact table reload strategy | Truncate + reload in 5,000-row chunks | Ensures idempotency; avoids connection timeouts on large loads |
-| Date timezone | UTC | Standardized per business requirement |
+| Date timezone | UTC | Standardized per business requirement ||
